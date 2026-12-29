@@ -1,0 +1,57 @@
+{
+    "brand_name": "Pixlonex",
+    "industry": "AI and Web Development",
+    "description": "Pixlonex is a digital agency helping businesses grow through intelligent automation and modern web development.",
+
+    "services": [
+        "Custom Website Development",
+        "WordPress Development",
+        "E-commerce Development",
+        "AI Chatbot Integration",
+        "AI Agents Development",
+        "Workflow Automation",
+        "Appointment Booking Automation",
+        "Lead Qualification",
+        "CRM Integration"
+    ],
+
+    "target_audience": [
+        "Small Business Owners",
+        "Startups",
+        "Entrepreneurs",
+        "Service-Based Businesses"
+    ],
+
+    "target_markets": [
+        "United States",
+        "United Kingdom"
+    ],
+
+    "brand_voice": [
+        "Professional",
+        "Innovative",
+        "Confident",
+        "Conversational"
+    ],
+
+    "brand_colors": {
+        "primary": "#B13BFF",
+        "secondary": "#FFCC00",
+        "dark": "#000000",
+        "light": "#FFFFFF"
+    },
+
+    "marketing_goals": [
+        "Lead Generation",
+        "Brand Awareness",
+        "Customer Education"
+    ],
+
+    "content_rules": [
+        "Do not mention service prices",
+        "Do not invent statistics",
+        "Do not guarantee business results",
+        "Avoid unnecessary technical jargon",
+        "Use clear calls to action"
+    ]
+}
